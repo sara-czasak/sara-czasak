@@ -9,6 +9,7 @@ I love turning complex logic into accessible, user-friendly applications — fro
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/sara-paulina-czasak-b8643b398)
 [![itch.io](https://img.shields.io/badge/itch.io-161B22?style=for-the-badge&logo=itchdotio&logoColor=58A6FF)](https://sara-czasak.itch.io/)
 [![TikTok](https://img.shields.io/badge/TikTok-161B22?style=for-the-badge&logo=tiktok&logoColor=58A6FF)](https://tiktok.com/@sara_czasak)
+[![CoderCard for @sara-czasak](https://coderlegion.com/codercard/sara-czasak.svg)](https://coderlegion.com/user/sara-czasak?ref=5649&utm_source=codercard&utm_medium=embed)
 
 <br>
 
